@@ -1,0 +1,453 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A1111111111111111111111 /* DescansoMentaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2222222222222222222222 /* DescansoMentaApp.swift */; };
+		1A3333333333333333333333 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A4444444444444444444444 /* ContentView.swift */; };
+		1A5555555555555555555555 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A6666666666666666666666 /* Assets.xcassets */; };
+		1A7777777777777777777777 /* LiquidGlassStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A8888888888888888888888 /* LiquidGlassStyle.swift */; };
+		1A9999999999999999999999 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AAAAAAAAAAAAAAAAAAAAAA /* Colors.swift */; };
+		1ABBBBBBBBBBBBBBBBBBBBBB /* Animations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ACCCCCCCCCCCCCCCCCCCCCC /* Animations.swift */; };
+		1ADDDDDDDDDDDDDDDDDDDDDD /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AEEEEEEEEEEEEEEEEEEEEE /* OnboardingView.swift */; };
+		1AFFFFFFFFFFFFFFFFFFFFFFF /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B1111111111111111111111 /* HomeView.swift */; };
+		1B2222222222222222222222 /* MeditationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B3333333333333333333333 /* MeditationView.swift */; };
+		1B4444444444444444444444 /* BreathingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B5555555555555555555555 /* BreathingView.swift */; };
+		1B6666666666666666666666 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B7777777777777777777777 /* StatsView.swift */; };
+		1B8888888888888888888888 /* MindfulnessModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B9999999999999999999999 /* MindfulnessModels.swift */; };
+		1BAAAAAAAAAAAAAAAAAAAAAA /* AIRecommendationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBBBBBBBBBBBBBBBBBBBBBB /* AIRecommendationService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A0000000000000000000000 /* DescansoMenta.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DescansoMenta.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A2222222222222222222222 /* DescansoMentaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DescansoMentaApp.swift; sourceTree = "<group>"; };
+		1A4444444444444444444444 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1A6666666666666666666666 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A8888888888888888888888 /* LiquidGlassStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidGlassStyle.swift; sourceTree = "<group>"; };
+		1AAAAAAAAAAAAAAAAAAAAAA /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		1ACCCCCCCCCCCCCCCCCCCCCC /* Animations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Animations.swift; sourceTree = "<group>"; };
+		1AEEEEEEEEEEEEEEEEEEEEE /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		1B1111111111111111111111 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		1B3333333333333333333333 /* MeditationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeditationView.swift; sourceTree = "<group>"; };
+		1B5555555555555555555555 /* BreathingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingView.swift; sourceTree = "<group>"; };
+		1B7777777777777777777777 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		1B9999999999999999999999 /* MindfulnessModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MindfulnessModels.swift; sourceTree = "<group>"; };
+		1BBBBBBBBBBBBBBBBBBBBBBB /* AIRecommendationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIRecommendationService.swift; sourceTree = "<group>"; };
+		1BCCCCCCCCCCCCCCCCCCCCCC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1AFFFFFFFFFFFFFFFFFFFFFFF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000002 /* DescansoMenta */,
+				1A0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000002 /* DescansoMenta */ = {
+			isa = PBXGroup;
+			children = (
+				1A2222222222222222222222 /* DescansoMentaApp.swift */,
+				1A4444444444444444444444 /* ContentView.swift */,
+				1A0000000000000000000010 /* Design */,
+				1A0000000000000000000011 /* Views */,
+				1A0000000000000000000012 /* Models */,
+				1A0000000000000000000013 /* Services */,
+				1A6666666666666666666666 /* Assets.xcassets */,
+				1BCCCCCCCCCCCCCCCCCCCCCC /* Info.plist */,
+			);
+			path = DescansoMenta;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000000 /* DescansoMenta.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000010 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				1A8888888888888888888888 /* LiquidGlassStyle.swift */,
+				1AAAAAAAAAAAAAAAAAAAAAA /* Colors.swift */,
+				1ACCCCCCCCCCCCCCCCCCCCCC /* Animations.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000011 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000020 /* Onboarding */,
+				1A0000000000000000000021 /* Home */,
+				1A0000000000000000000022 /* Meditation */,
+				1A0000000000000000000023 /* Breathing */,
+				1A0000000000000000000024 /* Stats */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000012 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1B9999999999999999999999 /* MindfulnessModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000013 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1BBBBBBBBBBBBBBBBBBBBBBB /* AIRecommendationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000020 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				1AEEEEEEEEEEEEEEEEEEEEE /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000021 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				1B1111111111111111111111 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000022 /* Meditation */ = {
+			isa = PBXGroup;
+			children = (
+				1B3333333333333333333333 /* MeditationView.swift */,
+			);
+			path = Meditation;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000023 /* Breathing */ = {
+			isa = PBXGroup;
+			children = (
+				1B5555555555555555555555 /* BreathingView.swift */,
+			);
+			path = Breathing;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000024 /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				1B7777777777777777777777 /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1AFFFFFFFFFFFFFFFFFFFFF0 /* DescansoMenta */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1AFFFFFFFFFFFFFFFFFFFFF1 /* Build configuration list for PBXNativeTarget "DescansoMenta" */;
+			buildPhases = (
+				1AFFFFFFFFFFFFFFFFFFFFF2 /* Sources */,
+				1AFFFFFFFFFFFFFFFFFFFFFFF /* Frameworks */,
+				1AFFFFFFFFFFFFFFFFFFFFF3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DescansoMenta;
+			productName = DescansoMenta;
+			productReference = 1A0000000000000000000000 /* DescansoMenta.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1AFFFFFFFFFFFFFFFFFFFFF4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1AFFFFFFFFFFFFFFFFFFFFF0 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1AFFFFFFFFFFFFFFFFFFFFF5 /* Build configuration list for PBXProject "DescansoMenta" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				es,
+				Base,
+			);
+			mainGroup = 1A0000000000000000000001;
+			productRefGroup = 1A0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1AFFFFFFFFFFFFFFFFFFFFF0 /* DescansoMenta */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1AFFFFFFFFFFFFFFFFFFFFF3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A5555555555555555555555 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1AFFFFFFFFFFFFFFFFFFFFF2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A3333333333333333333333 /* ContentView.swift in Sources */,
+				1A1111111111111111111111 /* DescansoMentaApp.swift in Sources */,
+				1A7777777777777777777777 /* LiquidGlassStyle.swift in Sources */,
+				1A9999999999999999999999 /* Colors.swift in Sources */,
+				1ABBBBBBBBBBBBBBBBBBBBBB /* Animations.swift in Sources */,
+				1ADDDDDDDDDDDDDDDDDDDDDD /* OnboardingView.swift in Sources */,
+				1AFFFFFFFFFFFFFFFFFFFFFFF /* HomeView.swift in Sources */,
+				1B2222222222222222222222 /* MeditationView.swift in Sources */,
+				1B4444444444444444444444 /* BreathingView.swift in Sources */,
+				1B6666666666666666666666 /* StatsView.swift in Sources */,
+				1B8888888888888888888888 /* MindfulnessModels.swift in Sources */,
+				1BAAAAAAAAAAAAAAAAAAAAAA /* AIRecommendationService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1AFFFFFFFFFFFFFFFFFFFFF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1AFFFFFFFFFFFFFFFFFFFFF7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1AFFFFFFFFFFFFFFFFFFFFF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DescansoMenta/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.descanso.menta;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1AFFFFFFFFFFFFFFFFFFFFF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DescansoMenta/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.descanso.menta;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1AFFFFFFFFFFFFFFFFFFFFF1 /* Build configuration list for PBXNativeTarget "DescansoMenta" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AFFFFFFFFFFFFFFFFFFFFF8 /* Debug */,
+				1AFFFFFFFFFFFFFFFFFFFFF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1AFFFFFFFFFFFFFFFFFFFFF5 /* Build configuration list for PBXProject "DescansoMenta" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AFFFFFFFFFFFFFFFFFFFFF6 /* Debug */,
+				1AFFFFFFFFFFFFFFFFFFFFF7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1AFFFFFFFFFFFFFFFFFFFFF4 /* Project object */;
+}
